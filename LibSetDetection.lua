@@ -33,7 +33,7 @@ LibSetDetection = LibSetDetection or {}
 local LSD = LibSetDetection
 
 local libName = "LibSetDetection"
-local libVersion = 5
+local libVersion = 6
 local libDebug = false
 local playerName = GetUnitName("player") 
 local EM = GetEventManager() 
